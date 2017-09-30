@@ -26,3 +26,11 @@ That’s it.
 After this has been done. Just restarted the application using.
 
 `supervisorctl restart all`
+
+Here is how I added `media` directive in `/etc/nginx/sites-available/elescape`
+
+![media](https://github.com/kishorpawar/workdone/blob/master/image.png)
+
+then restart nginx by the following command
+
+`systemctl restart nginx.service`
